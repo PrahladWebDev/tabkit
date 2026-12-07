@@ -1,11 +1,9 @@
 import { useEffect, useRef, useState } from 'react'
 import { PDFDocument, StandardFonts, rgb } from 'pdf-lib'
-import { ChevronLeft, ChevronRight, Download, ImagePlus, PenLine, Trash2, Type, CalendarDays } from 'lucide-react'
+import { ChevronLeft, ChevronRight, Download, ImagePlus, PenLine, Trash2, Type, CalendarDays, Highlighter, Eraser, Pencil, Square, Circle, Undo2, TextCursorInput, EyeOff } from 'lucide-react'
 import { Btn, Dropzone, Field, Input, Range } from '../components/UI.jsx'
 import { hexToRgb, loadLib, openPdf, pdfOk, renderPage, winAnsi } from '../lib/pdf.js'
 import { baseName, downloadBlob } from '../lib/utils.js'
-
-const SC = 1.25 // on-screen px per PDF point
 
 function SignaturePad({ onDone, onCancel }) {
   const ref = useRef(null), drawing = useRef(false)
@@ -41,12 +39,32 @@ function Thumbs({ doc, pg, onPick }) {
 export default function PdfEditor() {
   const [pen, setPen] = useState(false), [stroke, setStroke] = useState(null)
   const [words, setWords] = useState(null)
+  const [SC, setSC] = useState(1.25) // on-screen px per PDF point, fitted to the available width
+  const box = useRef(null)
   const [file, setFile] = useState(null), [doc, setDoc] = useState(null), [pg, setPg] = useState(1)
   const [items, setItems] = useState([]), [sel, setSel] = useState(null), [pad, setPad] = useState(false), [dim, setDim] = useState({ w: 0, h: 0 }), [err, setErr] = useState(''), [busy, setBusy] = useState(false)
   const cv = useRef(null), drag = useRef(null), imgIn = useRef(null), uid = useRef(0)
 
   const load = async ([f]) => { try { const d = await openPdf(f); setDoc(d); setFile(f); setPg(1); setItems([]); setErr('') } catch { setErr('This PDF could not be read. It may be damaged or password-protected.') } }
-  useEffect(() => { if (!doc) return; (async () => { const p = await doc.getPage(pg); if (p.rotate) setErr('This page is rotated. Edits may land in the wrong place, so rotate it first with the PDF Organizer.'); else setErr(''); const c = await renderPage(doc, pg, SC, cv.current); setDim({ w: c.width / SC, h: c.height / SC }) })() }, [doc, pg])
+  useEffect(() => { if (!doc) return; (async () => { const p = await doc.getPage(pg); if (p.rotate) setErr('This page is rotated. Edits may land in the wrong place, so rotate it first with the PDF Organizer.'); else setErr(''); const { width, height } = p.getViewport({ scale: 1 }); setDim({ w: width, h: height }) })() }, [doc, pg])
+  useEffect(() => {
+    if (!doc || !box.current) return
+    const fit = () => { if (dim.w) setSC(Math.max(0.3, Math.min(2, (box.current.clientWidth - 24) / dim.w))) }
+    fit()
+    const watch = new ResizeObserver(fit); watch.observe(box.current)
+    return () => watch.disconnect()
+  }, [doc, dim.w])
+  useEffect(() => {
+    if (!doc) return
+    let live = true
+    ;(async () => {
+      const c = await renderPage(doc, pg, SC)
+      if (!live || !cv.current) return
+      cv.current.width = c.width; cv.current.height = c.height
+      cv.current.getContext('2d').drawImage(c, 0, 0)
+    })()
+    return () => { live = false }
+  }, [doc, pg, SC])
 
   const add = (it) => { const id = ++uid.current; setItems((a) => [...a, { id, page: pg, x: dim.w / 2 - (it.w || 80) / 2, y: dim.h / 2 - (it.h || 20) / 2, ...it }]); setSel(id) }
   const upd = (id, p) => setItems((a) => a.map((x) => (x.id === id ? { ...x, ...p } : x)))
@@ -117,13 +135,13 @@ export default function PdfEditor() {
       <div className="flex flex-wrap items-center gap-2 rounded-xl bg-soft p-3">
         <Btn size="sm" variant="primary" onClick={() => add({ type: 'text', text: 'Text', size: 14, color: '#111111', w: 60, h: 16 })}><Type size={14} />Add text</Btn>
         <Btn size="sm" onClick={() => add({ type: 'text', text: new Date().toLocaleDateString('en-GB'), size: 12, color: '#111111', w: 70, h: 14 })}><CalendarDays size={14} />Add date</Btn>
-        <Btn size="sm" onClick={() => add({ type: 'box', color: '#ffe066', opacity: 0.4, w: 140, h: 16 })}>Highlight</Btn>
-        <Btn size="sm" onClick={() => add({ type: 'box', color: '#ffffff', opacity: 1, w: 140, h: 16 })}>Whiteout</Btn>
-        <Btn size="sm" variant={pen ? 'primary' : undefined} aria-pressed={pen} onClick={() => { setPen(!pen); setSel(null) }}>Draw</Btn>
-        {[['rect', 'Rectangle'], ['ellipse', 'Ellipse']].map(([s, n]) => <Btn key={s} size="sm" onClick={() => { setPen(false); add({ type: 'shape', shape: s, color: '#1c7ed6', w: 120, h: 60 }) }}>{n}</Btn>)}
-        <Btn size="sm" disabled={!items.length} onClick={() => { setItems((a) => a.slice(0, -1)); setSel(null) }}>Remove last</Btn>
-        <Btn size="sm" aria-pressed={!!words} variant={words ? 'primary' : undefined} onClick={editText}>Edit text</Btn>
-        <Btn size="sm" onClick={() => { setPen(false); add({ type: 'box', redact: true, color: '#000000', opacity: 1, w: 140, h: 18 }) }}>Redact</Btn>
+        <Btn size="sm" onClick={() => add({ type: 'box', color: '#ffe066', opacity: 0.4, w: 140, h: 16 })}><Highlighter size={14} />Highlight</Btn>
+        <Btn size="sm" onClick={() => add({ type: 'box', color: '#ffffff', opacity: 1, w: 140, h: 16 })}><Eraser size={14} />Whiteout</Btn>
+        <Btn size="sm" variant={pen ? 'primary' : undefined} aria-pressed={pen} onClick={() => { setPen(!pen); setSel(null) }}><Pencil size={14} />Draw</Btn>
+        {[['rect', 'Rectangle'], ['ellipse', 'Ellipse']].map(([s, n]) => <Btn key={s} size="sm" onClick={() => { setPen(false); add({ type: 'shape', shape: s, color: '#1c7ed6', w: 120, h: 60 }) }}>{s === 'rect' ? <Square size={14} /> : <Circle size={14} />}{n}</Btn>)}
+        <Btn size="sm" disabled={!items.length} onClick={() => { setItems((a) => a.slice(0, -1)); setSel(null) }}><Undo2 size={14} />Remove last</Btn>
+        <Btn size="sm" aria-pressed={!!words} variant={words ? 'primary' : undefined} onClick={editText}><TextCursorInput size={14} />Edit text</Btn>
+        <Btn size="sm" onClick={() => { setPen(false); add({ type: 'box', redact: true, color: '#000000', opacity: 1, w: 140, h: 18 }) }}><EyeOff size={14} />Redact</Btn>
         <Btn size="sm" onClick={() => setPad(true)}><PenLine size={14} />Signature</Btn>
         <Btn size="sm" onClick={() => imgIn.current.click()}><ImagePlus size={14} />Image</Btn>
         <input ref={imgIn} type="file" hidden accept="image/png,image/jpeg" onChange={(e) => { if (e.target.files[0]) pickImg(e.target.files); e.target.value = '' }} />
@@ -133,7 +151,7 @@ export default function PdfEditor() {
       {err && <p className="text-sm text-[#b8620a]" role="alert">{err}</p>}
       <div className="grid gap-4 lg:grid-cols-[96px_minmax(0,1fr)_240px]">
         <Thumbs doc={doc} pg={pg} onPick={(n) => { setPg(n); setSel(null) }} />
-        <div className="overflow-auto rounded-xl border border-line bg-soft p-3" onPointerDown={() => setSel(null)}>
+        <div ref={box} className="min-w-0 overflow-auto rounded-xl border border-line bg-soft p-3" onPointerDown={() => setSel(null)}>
           <div className="relative mx-auto inline-block bg-white shadow" style={{ width: dim.w * SC || undefined }} onPointerMove={onMove} onPointerUp={() => (drag.current = null)}>
             <canvas ref={cv} className="block" />
             {mine.map((it) => (
