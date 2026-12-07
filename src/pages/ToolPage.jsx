@@ -1,12 +1,13 @@
 import { lazy, Suspense, useEffect } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { ShieldCheck } from 'lucide-react'
-import { BY_SLUG, TOOLS } from '../data/tools.js'
+import { BY_SLUG } from '../data/tools.js'
 import { CAT } from '../data/categories.js'
 import { SITE } from '../config.js'
 import { Icon } from '../lib/icons.jsx'
 import { useLocal } from '../lib/store.js'
-import { FavBtn, ToolTile, tint } from '../components/ToolCard.jsx'
+import { FavBtn, tint } from '../components/ToolCard.jsx'
+import ToolGuide from '../components/ToolGuide.jsx'
 import NotFound from './NotFound.jsx'
 
 const loaders = import.meta.glob('../tools/*.jsx')
@@ -30,7 +31,6 @@ export default function ToolPage() {
   if (!tool) return <NotFound />
   const c = CAT[tool.cat]
   const Tool = tool.component ? getLazy(tool.component) : null
-  const related = TOOLS.filter((t) => t.cat === tool.cat && t.slug !== slug).slice(0, 4)
 
   return (
     <div className="mx-auto max-w-none">
@@ -55,12 +55,7 @@ export default function ToolPage() {
 
       <p className="mt-4 flex items-center gap-2 text-[13px] text-muted"><ShieldCheck size={15} />Runs on your device. Your input is never sent to a server.</p>
 
-      {related.length > 0 && (
-        <section className="mt-12">
-          <h2 className="mb-4 font-display text-xl font-bold">More in {c.name}</h2>
-          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">{related.map((t) => <ToolTile key={t.slug} tool={t} />)}</div>
-        </section>
-      )}
+      <ToolGuide key={`guide-${slug}`} tool={tool} category={c} />
     </div>
   )
 }
