@@ -33,7 +33,7 @@ export default function ToolPage() {
   const related = TOOLS.filter((t) => t.cat === tool.cat && t.slug !== slug).slice(0, 4)
 
   return (
-    <div className="mx-auto max-w-5xl">
+    <div className="mx-auto max-w-none">
       <nav className="mb-5 text-sm text-muted" aria-label="Breadcrumb">
         <Link to="/" className="hover:text-ink">All tools</Link><span className="mx-2">/</span>
         <Link to={`/c/${c.id}`} className="hover:text-ink">{c.name}</Link>
