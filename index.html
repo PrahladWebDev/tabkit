@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Tabkit — free online tools that run in your browser</title>
+    <meta name="description" content="Compress images, merge PDFs, format JSON, generate QR codes and more. Every tool runs on your device. Nothing is uploaded, no sign-up." />
+    <meta property="og:title" content="Tabkit — small jobs, done in this tab" />
+    <meta property="og:description" content="Free tools for files, text and code. Nothing is uploaded." />
+    <meta name="theme-color" content="#EDF0F5" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('tk-theme');
+          if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+          document.documentElement.dataset.theme = t;
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

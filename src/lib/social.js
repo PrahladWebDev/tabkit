@@ -1,0 +1,16 @@
+export const PRESETS = {
+  'instagram-post': { name: 'Instagram post', w: 1080, h: 1080 },
+  'instagram-story': { name: 'Instagram story / Reel', w: 1080, h: 1920, safeTop: 250, safeBottom: 250 },
+  'x-post': { name: 'X / Twitter post', w: 1600, h: 900 },
+  'x-header': { name: 'X / Twitter header', w: 1500, h: 500 },
+  'linkedin-post': { name: 'LinkedIn post', w: 1200, h: 627 },
+  'linkedin-banner': { name: 'LinkedIn banner', w: 1584, h: 396 },
+  'youtube-thumbnail': { name: 'YouTube thumbnail', w: 1280, h: 720 },
+  'youtube-banner': { name: 'YouTube channel art', w: 2560, h: 1440, safeBox: [1235, 423] },
+  'facebook-cover': { name: 'Facebook cover', w: 820, h: 312 },
+  'facebook-post': { name: 'Facebook post', w: 1200, h: 630 },
+  'pinterest-pin': { name: 'Pinterest pin', w: 1000, h: 1500 },
+  'og-image': { name: 'Open Graph (link preview)', w: 1200, h: 630 },
+  'whatsapp-status': { name: 'WhatsApp status', w: 1080, h: 1920, safeTop: 200, safeBottom: 200 },
+  'profile-picture': { name: 'Profile picture', w: 800, h: 800, circle: true },
+}
