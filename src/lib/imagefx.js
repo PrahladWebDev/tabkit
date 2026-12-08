@@ -144,3 +144,6 @@ export const MODES = {
     },
   },
 }
+
+import { modes4 } from './batch4-imagefx.js'
+Object.assign(MODES, modes4)

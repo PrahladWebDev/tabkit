@@ -115,3 +115,6 @@ export const gens = {
 
 import { gens3 } from './batch3-gens.js'
 Object.assign(gens, gens3)
+
+import { gens4 } from './batch4-gens.js'
+Object.assign(gens, gens4)

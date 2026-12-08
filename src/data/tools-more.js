@@ -436,6 +436,35 @@ export const MORE = [
   ref('docker-cheatsheet', 'Docker Cheat Sheet', 'developer', 'Container', 'The Docker and Compose commands you reach for.', { keywords: 'compose containers' }),
   ref('port-numbers', 'Common Port Numbers', 'developer', 'Plug', 'Well-known ports for SSH, databases, mail and dev servers.', { keywords: 'tcp udp network' }),
   ref('special-characters', 'Special Characters', 'text', 'Sparkles', 'Click to copy arrows, math, currency and symbols.', { keywords: 'symbols unicode copy paste emoji arrows' }),
-  // @@BATCH4
+  // ===== Batch 4 =====
+  fx('image-sharpen', 'Sharpen Image', 'Focus', 'Make soft photos crisper with an adjustable amount.', 'sharpen', 'sharp', { keywords: 'unsharp mask focus clarity' }),
+  fx('image-duotone', 'Duotone Image Effect', 'Palette', 'Recolor a photo with two colors, shadows and highlights.', 'duotone', 'duotone', { keywords: 'two color gradient map spotify' }),
+  fx('image-posterize', 'Posterize Image', 'Layers2', 'Reduce colors to flat poster-like bands.', 'posterize', 'poster', { keywords: 'flat levels pop art' }),
+  fx('image-threshold', 'Black & White Threshold', 'ToggleLeft', 'Turn a photo into pure two-tone art or a clean scan.', 'threshold', 'threshold', { keywords: 'binary stencil document scan 1-bit' }),
+  fx('image-vignette', 'Add Vignette', 'Aperture', 'Darken or lighten the edges to draw the eye in.', 'vignette', 'vignette', { keywords: 'dark corners edges' }),
+  fx('image-grain', 'Add Film Grain', 'Sparkle', 'Add analog film noise to a clean image.', 'grain', 'grain', { keywords: 'noise vintage texture' }),
+  fx('pixel-art-converter', 'Pixel Art Converter', 'Gamepad2', 'Turn any picture into retro pixel art.', 'pixelart', 'pixel-art', { keywords: '8-bit retro game sprite' }),
+  fx('image-edge-detect', 'Edge Detection & Sketch', 'PenTool', 'Trace the outlines of a photo like a line drawing.', 'edges', 'edges', { keywords: 'sobel outline sketch lines' }),
+  fx('image-emboss', 'Emboss Image', 'Mountain', 'Give a picture a raised, stamped-in-metal look.', 'emboss', 'emboss', { keywords: 'relief 3d' }),
+  fx('image-halftone', 'Halftone Effect', 'CircleDot', 'Rebuild a photo from dots like newspaper print.', 'halftone', 'halftone', { keywords: 'dots comic print pop' }),
+  fx('image-glitch', 'RGB Split Glitch Effect', 'Zap', 'Shift the color channels apart for a glitchy look.', 'glitch', 'glitch', { keywords: 'chromatic aberration vhs' }),
+  fx('image-fit-canvas', 'Fit Image to Canvas', 'Maximize2', 'Pad a photo to square, 4:5 or 9:16 without cropping.', 'canvas', 'padded', { keywords: 'instagram story square blur background no crop' }),
+
+  pdf('pdf-add-blank-pages', 'Add Blank Pages to PDF', 'FilePlus2', 'Insert blank pages where you need them.', 'PdfBlankPages', {}, { keywords: 'insert empty page duplex even odd' }),
+  pdf('pdf-resize-pages', 'Resize PDF Pages', 'Scaling', 'Fit every page to A4, A3, A5, Letter or Legal.', 'PdfResizePages', {}, { keywords: 'page size paper convert scale' }),
+
+  gen('whatsapp-link-generator', 'WhatsApp Link Generator', 'social', 'MessageCircle', 'Make a wa.me chat link with a pre-filled message.', { keywords: 'click to chat number button' }),
+  gen('utm-link-builder', 'UTM Link Builder', 'business', 'Tags', 'Add campaign tracking to any URL.', { keywords: 'google analytics campaign tracking marketing' }),
+  gen('upi-link-generator', 'UPI Payment Link Generator', 'business', 'IndianRupee', 'Build a upi://pay link to turn into a payment QR.', { keywords: 'india gpay phonepe paytm qr payment' }),
+
+  tr('curl-to-fetch', 'cURL to JavaScript fetch', 'developer', 'Terminal', 'Turn a curl command into fetch code.', { keywords: 'convert request api http postman' }),
+  tr('semver-sorter', 'Semantic Version Sorter', 'developer', 'GitCompare', 'Sort version numbers correctly, pre-releases included.', { keywords: 'semver release package npm' }),
+  tr('time-duration-sum', 'Time Duration Calculator', 'text', 'Timer', 'Add up times like 1:30, 2h 15m or 45 min.', { keywords: 'sum hours minutes total timesheet add' }),
+  tr('sitemap-xml-generator', 'Sitemap XML Generator', 'developer', 'Map', 'Turn a list of URLs into a valid sitemap.xml.', { keywords: 'seo search engine' }),
+
+  calc('successive-discount-calculator', 'Successive Discount Calculator', 'calculators', 'Percent', 'The real discount when offers stack, like 20% then 10%.', { keywords: 'double discount stacked chained' }),
+  calc('wpm-calculator', 'Typing Speed Calculator', 'calculators', 'Keyboard', 'Words per minute and accuracy from a typing test.', { keywords: 'wpm words per minute typing test' }),
+  calc('resistor-color-code-calculator', 'Resistor Color Code Calculator', 'calculators', 'CircuitBoard', 'Read a 4-band resistor from its colors.', { keywords: 'ohms electronics bands' }),
+  // @@BATCH5
   // @@END
 ]
