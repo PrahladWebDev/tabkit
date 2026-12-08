@@ -118,3 +118,6 @@ Object.assign(gens, gens3)
 
 import { gens4 } from './batch4-gens.js'
 Object.assign(gens, gens4)
+
+import { gens5 } from './batch5-gens.js'
+Object.assign(gens, gens5)

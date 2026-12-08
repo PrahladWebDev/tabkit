@@ -465,6 +465,22 @@ export const MORE = [
   calc('successive-discount-calculator', 'Successive Discount Calculator', 'calculators', 'Percent', 'The real discount when offers stack, like 20% then 10%.', { keywords: 'double discount stacked chained' }),
   calc('wpm-calculator', 'Typing Speed Calculator', 'calculators', 'Keyboard', 'Words per minute and accuracy from a typing test.', { keywords: 'wpm words per minute typing test' }),
   calc('resistor-color-code-calculator', 'Resistor Color Code Calculator', 'calculators', 'CircuitBoard', 'Read a 4-band resistor from its colors.', { keywords: 'ohms electronics bands' }),
+  tr('sql-in-clause-builder', 'SQL IN Clause Builder', 'developer', 'Database', 'Turn a list of values into a ready WHERE ... IN (...) clause.', { keywords: 'sql where list ids quote comma query' }),
+  tr('html-table-to-csv', 'HTML Table to CSV', 'data', 'Table', 'Pull the rows out of an HTML table into CSV.', { keywords: 'scrape convert excel spreadsheet' }),
+  tr('json-to-go-struct', 'JSON to Go Struct', 'developer', 'Braces', 'Generate Go structs with json tags from a JSON sample.', { keywords: 'golang type generator' }),
+  tr('json-to-python-dataclass', 'JSON to Python Dataclass', 'developer', 'FileCode', 'Generate Python dataclasses with type hints from JSON.', { keywords: 'typing class model generator' }),
+  tr('mongodb-objectid-decoder', 'MongoDB ObjectId Decoder', 'developer', 'Fingerprint', 'See the creation time, random value and counter hidden inside an ObjectId.', { keywords: 'mongo bson _id timestamp' }),
+
+  calc('roas-calculator', 'ROAS Calculator', 'calculators', 'Megaphone', 'Return on ad spend, break-even ROAS and profit after ads.', { keywords: 'return advertising facebook google meta marketing' }),
+  calc('ad-cost-metrics-calculator', 'CPM, CPC, CPA & CTR Calculator', 'calculators', 'MousePointerClick', 'Work out your ad costs and rates from spend, clicks and conversions.', { keywords: 'cost per click impression acquisition marketing' }),
+  calc('customer-lifetime-value-calculator', 'Customer Lifetime Value Calculator', 'calculators', 'UserCheck', 'LTV, LTV to CAC ratio and the months to earn back what you spent to win a customer.', { keywords: 'ltv cac saas ecommerce' }),
+  calc('churn-rate-calculator', 'Churn Rate Calculator', 'calculators', 'UserMinus', 'Customer churn, retention and average lifetime for any period.', { keywords: 'retention saas subscription cancel' }),
+
+  gen('htaccess-redirect-generator', '.htaccess Redirect Generator', 'developer', 'Shuffle', 'Make Apache rules for HTTPS, www, page and domain redirects.', { keywords: 'apache 301 302 rewrite' }),
+  gen('systemd-service-generator', 'systemd Service File Generator', 'developer', 'Cog', 'Write a .service file to keep an app running on a Linux server.', { keywords: 'linux vps daemon node autostart unit' }),
+  gen('pm2-ecosystem-generator', 'PM2 Ecosystem File Generator', 'developer', 'Rocket', 'Build an ecosystem.config.cjs for Node apps, with cluster mode.', { keywords: 'node process manager vps deploy' }),
+  gen('cors-headers-generator', 'CORS Headers Generator', 'developer', 'ShieldCheck', 'Get CORS settings for Express, nginx or Apache.', { keywords: 'cross origin access-control preflight api' }),
+  gen('mongodb-objectid-generator', 'MongoDB ObjectId Generator', 'developer', 'Fingerprint', 'Make fresh ObjectIds for seed data and tests.', { keywords: 'mongo bson _id random' }),
   // @@BATCH5
   // @@END
 ]
