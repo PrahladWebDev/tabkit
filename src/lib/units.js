@@ -22,3 +22,6 @@ export const UNITS = {
     conv: (x, f, t) => { const kmpl = { 'km/L': (y) => y, 'L/100km': (y) => 100 / y, 'mpg (US)': (y) => y * 0.425143707, 'mpg (UK)': (y) => y * 0.354006189 }[f](x); return { 'km/L': (y) => y, 'L/100km': (y) => 100 / y, 'mpg (US)': (y) => y / 0.425143707, 'mpg (UK)': (y) => y / 0.354006189 }[t](kmpl) },
   },
 }
+
+import { units3 } from './batch3-units.js'
+Object.assign(UNITS, units3)

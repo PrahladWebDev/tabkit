@@ -1,6 +1,6 @@
 # Tabkit
 
-320 browser-only tools across 13 categories (text, developer, data, design, images, PDF, files, media, utilities, calculators, business, social, security). Vite + React + Tailwind. No backend: the build output is plain static files.
+418 browser-only tools across 13 categories (text, developer, data, design, images, PDF, files, media, utilities, calculators, business, social, security). Vite + React + Tailwind. No backend: the build output is plain static files.
 
 ## Before you build
 Edit `src/config.js` (name, `url`, author, social links). `url` feeds `sitemap.xml` and `robots.txt`.

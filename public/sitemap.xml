@@ -27,6 +27,7 @@
   <url><loc>https://tabkit.prahladsingh.in/tools/lorem-ipsum</loc></url>
   <url><loc>https://tabkit.prahladsingh.in/tools/diff-checker</loc></url>
   <url><loc>https://tabkit.prahladsingh.in/tools/markdown-editor</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/latex-editor</loc></url>
   <url><loc>https://tabkit.prahladsingh.in/tools/json-formatter</loc></url>
   <url><loc>https://tabkit.prahladsingh.in/tools/json-minify</loc></url>
   <url><loc>https://tabkit.prahladsingh.in/tools/base64-encode</loc></url>
@@ -373,4 +374,62 @@
   <url><loc>https://tabkit.prahladsingh.in/tools/decision-wheel</loc></url>
   <url><loc>https://tabkit.prahladsingh.in/tools/pdf-delete-pages</loc></url>
   <url><loc>https://tabkit.prahladsingh.in/tools/pdf-extract-pages</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/title-case</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/remove-stop-words</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/duplicate-word-finder</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/sort-words</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/unique-words</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/remove-numbers</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/format-numbers</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/acronym-generator</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/nato-phonetic</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/braille-translator</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/atbash-cipher</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/vigenere-cipher</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/tsv-to-json</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/csv-delimiter-converter</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/extract-domains</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/extract-colors</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/email-validator</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/mac-address-formatter</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/ppf-calculator</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/rd-calculator</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/tdee-calculator</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/sleep-calculator</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/working-days-calculator</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/electricity-cost-calculator</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/paint-calculator</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/tile-calculator</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/weighted-grade-calculator</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/concrete-calculator</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/markdown-table-formatter</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/json-to-sql-insert</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/json-key-case-converter</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/column-extractor</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/whitespace-table-to-csv</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/sort-ip-addresses</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/character-codes</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/json-to-jsonl</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/jsonl-to-json</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/sentence-splitter</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/step-up-sip-calculator</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/swp-calculator</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/week-number-calculator</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/leap-year-checker</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/bitrate-size-calculator</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/battery-life-calculator</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/one-rep-max-calculator</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/factorial-calculator</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/force-converter</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/data-rate-converter</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/density-converter</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/flow-rate-converter</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/gitignore-generator</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/cron-expression-generator</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/nginx-config-generator</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/dockerfile-generator</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/markdown-cheatsheet</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/docker-cheatsheet</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/port-numbers</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/special-characters</loc></url>
 </urlset>

@@ -320,3 +320,9 @@ export const calcs = {
 
 import { batch1Calcs } from './batch1-calcs.js'
 Object.assign(calcs, batch1Calcs)
+
+import { batch2Calcs } from './batch2-calcs.js'
+Object.assign(calcs, batch2Calcs)
+
+import { batch3Calcs } from './batch3-calcs.js'
+Object.assign(calcs, batch3Calcs)

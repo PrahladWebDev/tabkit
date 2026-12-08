@@ -112,3 +112,6 @@ export const gens = {
   // @@STATIC
 
 }
+
+import { gens3 } from './batch3-gens.js'
+Object.assign(gens, gens3)

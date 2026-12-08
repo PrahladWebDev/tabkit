@@ -15,3 +15,6 @@ export const REFS = {
   'git-cheatsheet': { cols: ['Command', 'What it does'], rows: git, mono: [0], copy: 0 },
   'linux-commands': { cols: ['Command', 'What it does'], rows: linux, mono: [0], copy: 0 },
 }
+
+import { refs3 } from './batch3-refs.js'
+Object.assign(REFS, refs3)
