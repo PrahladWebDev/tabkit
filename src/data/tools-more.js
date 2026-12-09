@@ -483,4 +483,31 @@ export const MORE = [
   gen('mongodb-objectid-generator', 'MongoDB ObjectId Generator', 'developer', 'Fingerprint', 'Make fresh ObjectIds for seed data and tests.', { keywords: 'mongo bson _id random' }),
   // @@BATCH5
   // @@END
+  // ===== Batch 6 =====
+  tr('json-to-mongoose-schema', 'JSON to Mongoose Schema', 'developer', 'Database', 'Generate a Mongoose model from a JSON sample.', { handles: ['json'], keywords: 'mongodb mongoose model schema generator node' }),
+  tr('json-to-zod-schema', 'JSON to Zod Schema', 'developer', 'ShieldCheck', 'Generate a Zod validation schema and TypeScript type from JSON.', { handles: ['json'], keywords: 'validation typescript zod z.object infer' }),
+  tr('env-to-example', '.env to .env.example', 'developer', 'EyeOff', 'Strip the secrets out of a .env file to share a safe template.', { keywords: 'dotenv secrets template remove values' }),
+  tr('css-px-to-rem', 'CSS px ⇄ rem Converter', 'design', 'Ruler', 'Convert every px in your CSS to rem, or back again.', { keywords: 'pixels responsive accessibility font size' }),
+  tr('color-list-converter', 'Color List Converter', 'design', 'Pipette', 'Convert a whole list of HEX, RGB and HSL colors at once.', { keywords: 'bulk batch hex rgb hsl format css variables' }),
+  tr('lines-json-array', 'Lines ⇄ JSON Array', 'data', 'Brackets', 'Turn a list of lines into a JSON array, or an array back into lines.', { handles: ['text', 'json'], keywords: 'list array strings convert' }),
+  tr('list-compare', 'List Compare', 'text', 'GitCompare', 'See what is only in list A, only in list B, and in both.', { keywords: 'difference intersection overlap diff lists unique' }),
+  tr('regex-escape', 'Regex Escape', 'developer', 'Regex', 'Escape text so it matches literally inside a regular expression.', { keywords: 'special characters literal backslash' }),
+  tr('package-json-install-commands', 'package.json to Install Commands', 'developer', 'Package', 'Turn dependencies into npm, Yarn, pnpm or Bun install commands.', { handles: ['json'], keywords: 'npm yarn pnpm bun dependencies devdependencies' }),
+  tr('http-headers-converter', 'HTTP Headers Converter', 'developer', 'ListTree', 'Turn raw HTTP headers into JSON, curl flags or a fetch object.', { keywords: 'header request response curl fetch json cookie' }),
+
+  calc('hra-exemption-calculator', 'HRA Exemption Calculator', 'calculators', 'House', 'Work out how much of your house rent allowance is tax free.', { keywords: 'salary income tax india 10(13A) old regime rent' }),
+  calc('loan-prepayment-calculator', 'Loan Prepayment Calculator', 'calculators', 'PiggyBank', 'See the interest and time you save by paying extra on a loan.', { keywords: 'home loan emi part payment foreclosure save interest' }),
+  calc('uptime-sla-calculator', 'Uptime & SLA Calculator', 'calculators', 'Activity', 'See how much downtime 99.9% really allows.', { keywords: 'nines availability downtime percentage server' }),
+  calc('raid-capacity-calculator', 'RAID Capacity Calculator', 'calculators', 'HardDrive', 'Usable space and fault tolerance for RAID 0, 1, 5, 6 and 10.', { keywords: 'disk storage nas array' }),
+  calc('golden-ratio-calculator', 'Golden Ratio Calculator', 'design', 'Ratio', 'Split any length into golden-ratio parts for layouts and type.', { keywords: 'phi 1.618 proportion layout' }),
+  calc('salary-hike-calculator', 'Salary Hike Calculator', 'calculators', 'TrendingUp', 'Find your new salary from a hike, or the hike from a new salary.', { keywords: 'raise increment appraisal percent' }),
+
+  gen('conventional-commit-generator', 'Conventional Commit Message Generator', 'developer', 'GitBranch', 'Write a feat, fix or chore commit message in the standard format.', { keywords: 'git feat fix semver changelog breaking' }),
+  gen('docker-compose-generator', 'Docker Compose Generator', 'developer', 'Container', 'A compose file for your app with MongoDB, Redis or PostgreSQL.', { keywords: 'compose yaml mongo redis postgres' }),
+  gen('github-actions-workflow-generator', 'GitHub Actions Workflow Generator', 'developer', 'Workflow', 'CI, or a deploy to your VPS with rsync or PM2.', { keywords: 'ci cd deploy yaml vps rsync pm2 node' }),
+  gen('ssh-config-generator', 'SSH Config Generator', 'developer', 'Terminal', 'A ~/.ssh/config entry so you can connect with one short name.', { keywords: 'ssh host alias key jump proxy vps' }),
+  gen('ufw-rules-generator', 'UFW Firewall Rules Generator', 'security', 'BrickWall', 'Ubuntu firewall commands for SSH, web and your own ports.', { keywords: 'ubuntu linux vps firewall ports iptables' }),
+  gen('license-generator', 'Open Source License Generator', 'developer', 'Scale', 'A ready LICENSE file: MIT, ISC, BSD or Unlicense.', { keywords: 'mit license file open source copyright' }),
+  gen('css-clamp-generator', 'CSS clamp() Generator', 'design', 'MoveHorizontal', 'Fluid font sizes and spacing that scale between two screen widths.', { keywords: 'fluid typography responsive font size viewport' }),
+  gen('express-boilerplate-generator', 'Express Server Boilerplate Generator', 'developer', 'Server', 'A tidy Express starter with CORS, helmet, rate limiting and Mongoose.', { keywords: 'node express starter api mongoose cors backend' }),
 ]
