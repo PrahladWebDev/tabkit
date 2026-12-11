@@ -518,4 +518,28 @@
   <url><loc>https://tabkit.prahladsingh.in/tools/tsconfig-generator</loc></url>
   <url><loc>https://tabkit.prahladsingh.in/tools/webmanifest-generator</loc></url>
   <url><loc>https://tabkit.prahladsingh.in/tools/ical-event-generator</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/toml-to-json</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/ini-properties-to-json</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/json-to-csharp-class</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/json-to-java-class</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/recipe-scaler</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/json-duplicate-key-finder</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/csv-to-yaml</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/url-cleaner</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/amount-in-words-calculator</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/nps-calculator</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/flat-to-reducing-rate-calculator</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/stock-average-calculator</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/brick-calculator</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/solar-system-size-calculator</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/z-score-calculator</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/bitwise-calculator</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/postgres-user-script-generator</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/redis-conf-generator</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/backup-script-generator</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/logrotate-config-generator</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/github-issue-template-generator</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/vcard-generator</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/mailto-link-generator</loc></url>
+  <url><loc>https://tabkit.prahladsingh.in/tools/google-calendar-link-generator</loc></url>
 </urlset>

@@ -338,3 +338,6 @@ Object.assign(calcs, batch6Calcs)
 
 import { batch7Calcs } from './batch7-calcs.js'
 Object.assign(calcs, batch7Calcs)
+
+import { batch8Calcs } from './batch8-calcs.js'
+Object.assign(calcs, batch8Calcs)
