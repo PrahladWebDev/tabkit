@@ -259,3 +259,5 @@ export const batch8Calcs = {
     },
   },
 }
+
+export { indianWords }

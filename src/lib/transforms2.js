@@ -502,3 +502,6 @@ Object.assign(more, batch7)
 
 import { batch8 } from './batch8-transforms.js'
 Object.assign(more, batch8)
+
+import { batch9 } from './batch9-transforms.js'
+Object.assign(more, batch9)

@@ -508,3 +508,5 @@ export const batch8 = {
     run: cleanUrls,
   },
 }
+
+export { infer, pascal, camel, mergeObjs }
