@@ -4,6 +4,7 @@ import tailwindcss from '@tailwindcss/vite'
 
 export default defineConfig({
   plugins: [react(), tailwindcss()],
+  worker: { format: 'es' }, // the Image Sorter worker uses code-splitting
   build: {
     chunkSizeWarningLimit: 1500,
     rollupOptions: {
