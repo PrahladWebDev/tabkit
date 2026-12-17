@@ -22,7 +22,7 @@ export const TOOLS = [
   T('diff-checker', 'Diff Checker', 'text', 'GitCompare', 'Compare two texts and see what changed.', { component: 'DiffChecker', keywords: 'compare difference' }),
   T('markdown-editor', 'Markdown Editor', 'text', 'FileText', 'Write Markdown with a live preview.', { component: 'MarkdownEditor', keywords: 'md preview' }),
 
-  T('latex-editor', 'LaTeX Editor', 'text', 'FileText', 'Write LaTeX, preview it and export to six formats.', { component: 'LatexEditor', keywords: 'tex equation paper' }),
+  T('latex-editor', 'LaTeX Editor', 'text', 'FileText', 'Write LaTeX and compile real PDFs, with projects, packages, templates and references.', { component: 'LatexEditor', handles: ['text'], keywords: 'tex overleaf equation paper thesis resume beamer tikz bibtex pdf' }),
 
   // Developer
   T('json-formatter', 'JSON Formatter', 'developer', 'Braces', 'Validate, prettify and indent JSON.', { transform: true, handles: ['json'], keywords: 'pretty print validate beautify' }),

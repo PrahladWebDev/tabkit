@@ -11,6 +11,10 @@
   --accent-ink: #ffffff;
   --mark: #ffe45c;
   --mark-ink: #0e1726;
+  --tx-cmd: #1f3bd6;
+  --tx-arg: #0b7a6b;
+  --tx-math: #a3430b;
+  --tx-brace: #7a4bc4;
 }
 [data-theme="dark"] {
   --bg: #0a101c;
@@ -21,6 +25,10 @@
   --soft: #18233a;
   --accent: #8197ff;
   --accent-ink: #0a101c;
+  --tx-cmd: #9db0ff;
+  --tx-arg: #63d8c4;
+  --tx-math: #ffb27a;
+  --tx-brace: #c9a8ff;
 }
 
 @theme inline {
