@@ -366,6 +366,7 @@ export const MORE = [
   T('hex-viewer', 'Hex Viewer', 'files', 'Binary', 'Look at the raw bytes of any file as hex and text.', { component: 'HexViewer', handles: ['any'], keywords: 'hexdump binary bytes' }),
   T('image-to-ascii', 'Image to ASCII Art', 'images', 'Grid3x3', 'Turn a picture into text art.', { component: 'ImageToAscii', handles: ['image'], keywords: 'text art' }),
   T('add-text-to-image', 'Add Text to Image', 'images', 'Type', 'Write a caption or title on top of a photo.', { component: 'AddTextImage', handles: ['image'], keywords: 'caption overlay watermark' }),
+  T('background-remover', 'Background Remover', 'images', 'Scissors', 'Cut out people, products, pets and more, then add a new background.', { component: 'BackgroundRemover', handles: ['image'], keywords: 'remove bg background eraser transparent png cutout passport product photo white background blur' }),
   T('image-sorter', 'Image Sorter', 'images', 'Images', 'Sort a pile of images into folders by what is in them.', { component: 'ImageSorter', handles: ['image'], keywords: 'categorize category organize classify group folder anime' }),
   T('image-compare', 'Image Compare Slider', 'images', 'ArrowLeftRight', 'Slide between a before and after image.', { component: 'ImageCompare', handles: ['image'], keywords: 'before after' }),
   T('text-to-speech', 'Text to Speech', 'media', 'Volume2', 'Hear any text read out loud with your device’s voices.', { component: 'TextToSpeech', keywords: 'read aloud voice tts' }),

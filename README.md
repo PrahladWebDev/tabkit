@@ -1,8 +1,10 @@
 # Tabkit
 
-553 browser-only tools across 13 categories (text, developer, data, design, images, PDF, files, media, utilities, calculators, business, social, security). Vite + React + Tailwind. No backend: the build output is plain static files.
+554 browser-only tools across 13 categories (text, developer, data, design, images, PDF, files, media, utilities, calculators, business, social, security). Vite + React + Tailwind. No backend: the build output is plain static files.
 
 The LaTeX Editor runs a real TeX engine in the browser. Its files (about 125 MB) are in `public/tex`; see the README there.
+
+The Background Remover runs its own model in the browser (46 MB, in `public/models`; see the README there). It uses the GPU when there is one and the CPU otherwise.
 
 ## Before you build
 Edit `src/config.js` (name, `url`, author, social links). `url` feeds `sitemap.xml` and `robots.txt`.

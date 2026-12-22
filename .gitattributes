@@ -1,1 +1,2 @@
 public/tex/*.bin binary
+public/models/*.onnx binary
