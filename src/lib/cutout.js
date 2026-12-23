@@ -285,6 +285,13 @@ export async function exportImage(file, result, strokes, { clean, bg, crop, form
   if (!blob) throw new Error('too big')
   return blob // Safari may answer with PNG when asked for WebP, so go by blob.type
 }
+// The cutout on its own, for Photo Studio. Works in strips to keep memory low.
+export function cutout(source, result, clean = 10) {
+  const W = source.width, H = source.height, mask = maskCanvas(result), colors = edgeColors(source, mask), lut = curve(clean), out = canvas(W, H)
+  ctx2d(out, true)
+  for (let y = 0; y < H; y += 768) paint(out, source, (x) => drawMask(x, mask, [], W, H, y), colors, lut, 0, y, W, Math.min(768, H - y))
+  return out
+}
 export function thumbnail(source, result) {
   const s = shrink(source, source.width, source.height, ...((k) => [source.width * k, source.height * k])(Math.min(1, 240 / Math.max(source.width, source.height))))
   const p = createPreview(s, result)

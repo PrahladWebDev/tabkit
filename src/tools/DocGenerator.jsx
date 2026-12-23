@@ -87,7 +87,7 @@ export default function DocGenerator({ kind = 'invoice' }) {
         <div className="space-y-2">
           <div className="label">{cfg.expense ? 'Expenses' : 'Items'}</div>
           {d.rows.map((r, i) => (
-            <div key={i} className="grid items-center gap-2" style={{ gridTemplateColumns: cfg.expense ? '110px minmax(0,1fr) 90px 80px 32px' : cfg.prices ? 'minmax(0,1fr) 64px 90px 32px' : 'minmax(0,1fr) 80px 32px' }}>
+            <div key={i} className={`grid items-center gap-2 ${cfg.expense ? 'grid-cols-2 border-b border-line pb-3 sm:grid-cols-[110px_minmax(0,1fr)_90px_80px_32px] sm:border-0 sm:pb-0' : ''}`} style={cfg.expense ? undefined : { gridTemplateColumns: cfg.prices ? 'minmax(0,1fr) 64px 90px 32px' : 'minmax(0,1fr) 80px 32px' }}>
               {cfg.expense && <Input type="date" aria-label="Date" value={r.d} onChange={(e) => setRow(i, 'd', e.target.value)} />}
               <Input placeholder={cfg.prices ? 'Description' : 'Item'} aria-label="Description" value={r.desc} onChange={(e) => setRow(i, 'desc', e.target.value)} />
               {cfg.expense && <Input placeholder="Category" aria-label="Category" value={r.cat} onChange={(e) => setRow(i, 'cat', e.target.value)} />}

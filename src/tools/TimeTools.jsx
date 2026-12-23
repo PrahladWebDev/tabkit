@@ -32,7 +32,7 @@ function Countdown() {
   useEffect(() => { const i = setInterval(() => setNow(Date.now()), 1000); return () => clearInterval(i) }, [])
   const target = new Date(`${d}T${t || '00:00'}`).getTime(), diff = target - now, ok = !Number.isNaN(target)
   const parts = ok ? [['days', Math.floor(Math.abs(diff) / 864e5)], ['hours', Math.floor((Math.abs(diff) % 864e5) / 36e5)], ['minutes', Math.floor((Math.abs(diff) % 36e5) / 6e4)], ['seconds', Math.floor((Math.abs(diff) % 6e4) / 1e3)]] : []
-  return <div className="space-y-4"><div className="flex max-w-md gap-3"><Field label="Date"><Input type="date" value={d} onChange={(e) => setD(e.target.value)} /></Field><Field label="Time"><Input type="time" value={t} onChange={(e) => setT(e.target.value)} /></Field></div>
+  return <div className="space-y-4"><div className="grid max-w-md grid-cols-[repeat(auto-fit,minmax(130px,1fr))] gap-3"><Field label="Date"><Input type="date" value={d} onChange={(e) => setD(e.target.value)} /></Field><Field label="Time"><Input type="time" value={t} onChange={(e) => setT(e.target.value)} /></Field></div>
     {ok && <><div className="grid grid-cols-4 gap-3">{parts.map(([l, v]) => <div key={l} className="rounded-2xl bg-ink p-4 text-center text-bg"><div className="font-mono text-4xl font-extrabold tabular-nums sm:text-5xl">{String(v).padStart(2, '0')}</div><div className="text-xs opacity-70">{l}</div></div>)}</div><p className="text-center text-sm text-muted">{diff >= 0 ? 'until' : 'since'} {new Date(target).toLocaleString(undefined, { dateStyle: 'full', timeStyle: 'short' })}</p></>}</div>
 }
 export default function TimeTools({ mode }) { return { stopwatch: <Stopwatch />, timer: <Timer />, pomodoro: <Timer pomodoro />, countdown: <Countdown /> }[mode] }

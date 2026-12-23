@@ -53,9 +53,9 @@ export default function TransformTool({ id }) {
           <Textarea className="h-72 w-full lg:h-[26rem]" value={input} onChange={(e) => setInput(e.target.value)} placeholder="Paste or type here, or drop a text file on the home page…" />
         </Field>
         <div>
-          <div className="mb-1.5 flex items-center justify-between">
+          <div className="mb-1.5 flex flex-wrap items-center justify-between gap-x-3 gap-y-1.5">
             <span className="label !mb-0">{cfg.outLabel || 'Output'}</span>
-            <div className="flex gap-1.5">
+            <div className="flex flex-wrap gap-1.5">
               <CopyBtn text={out} />
               <Btn size="sm" disabled={!out} onClick={() => downloadBlob(new Blob([out], { type: 'text/plain' }), `result.${cfg.ext || 'txt'}`)}><Download size={14} />Save</Btn>
               <Btn size="sm" disabled={!out} onClick={() => setInput(out)} title="Use the output as the new input"><ArrowLeftRight size={14} />Reuse</Btn>

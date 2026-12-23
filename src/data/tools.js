@@ -78,5 +78,5 @@ export const TOOLS = [
   ...MORE,
 ]
 
-export const POPULAR = ['image-compress', 'pdf-merge', 'json-formatter', 'qr-generator', 'images-to-pdf', 'password-generator', 'image-convert', 'word-counter']
+export const POPULAR = ['photo-studio', 'video-studio', 'image-compress', 'pdf-merge', 'json-formatter', 'qr-generator', 'images-to-pdf', 'password-generator', 'word-counter']
 export const BY_SLUG = Object.fromEntries(TOOLS.map((t) => [t.slug, t]))

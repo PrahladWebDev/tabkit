@@ -39,9 +39,9 @@ export function Toggle({ checked, onChange, children }) {
 }
 export function Seg({ value, onChange, options }) {
   return (
-    <div className="inline-flex rounded-xl border border-line bg-soft p-0.5">
+    <div className="inline-flex max-w-full overflow-x-auto rounded-xl border border-line bg-soft p-0.5 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
       {options.map(([v, l]) => (
-        <button key={v} type="button" onClick={() => onChange(v)} className={`cursor-pointer rounded-[10px] px-3 py-1.5 text-[13px] font-semibold transition-colors ${value === v ? 'bg-surface text-ink shadow-sm' : 'text-muted hover:text-ink'}`}>{l}</button>
+        <button key={v} type="button" onClick={() => onChange(v)} className={`shrink-0 cursor-pointer rounded-[10px] px-3 py-1.5 text-[13px] font-semibold transition-colors ${value === v ? 'bg-surface text-ink shadow-sm' : 'text-muted hover:text-ink'}`}>{l}</button>
       ))}
     </div>
   )

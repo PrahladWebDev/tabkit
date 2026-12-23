@@ -55,6 +55,14 @@ body {
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
+/* Phones must never scroll sideways: grid items may shrink below their content, and `clip` is the safety net
+   (unlike `hidden` it keeps the sticky header working). */
+html, body { overflow-x: clip; }
+@layer base {
+  .grid > * { min-width: 0; }
+  fieldset { min-width: 0; }
+  main { overflow-wrap: break-word; }
+}
 ::selection { background: var(--mark); color: var(--mark-ink); }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 8px; }
 

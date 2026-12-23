@@ -26,7 +26,7 @@ export default function GenTool({ id }) {
         {!cfg.static && <Btn variant="primary" className="w-full" onClick={() => setTick((t) => t + 1)}><RefreshCw size={15} />Generate again</Btn>}
       </div>
       <div>
-        <div className="mb-1.5 flex items-center justify-between">
+        <div className="mb-1.5 flex flex-wrap items-center justify-between gap-x-3 gap-y-1.5">
           <span className="label !mb-0">Result</span>
           <div className="flex gap-1.5"><CopyBtn text={text} /><Btn size="sm" disabled={!text} onClick={() => downloadBlob(new Blob([text], { type: 'text/plain' }), `${id}.txt`)}><Download size={14} />Save</Btn></div>
         </div>
